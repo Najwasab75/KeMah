@@ -1,6 +1,6 @@
-
 import streamlit as st
 import sqlite3
+import tempfile
 from pathlib import Path
 from datetime import date
 from werkzeug.security import generate_password_hash, check_password_hash
@@ -12,16 +12,16 @@ st.set_page_config(
     layout="wide"
 )
 
-# LOKASI DATABASE ASLI
-BASE_DIR = Path(__file__).parent
-DB_NAME = BASE_DIR / "KeMah_Bootstrap_Flask_Starter" / "kemah.db"
+# LOKASI DATABASE
+DB_NAME = Path(tempfile.gettempdir()) / "kemah.db"
 
 
 # KONEKSI DATABASE
 def get_db():
-    conn = sqlite3.connect(DB_NAME)
+    conn = sqlite3.connect(str(DB_NAME))
     conn.row_factory = sqlite3.Row
     return conn
+
 
 
 # MEMBUAT TABEL JIKA BELUM ADA
