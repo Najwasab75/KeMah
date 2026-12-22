@@ -30,3 +30,10 @@ streamlit run app.py
 
 ## Tujuan Aplikasi
 Aplikasi KeMah dibuat untuk membantu mahasiswa agar lebih mudah dalam mengatur, mencatat, dan memantau kondisi keuangan mereka.
+
+## Video Demo KeMah
+
+Video demonstrasi aplikasi KeMah dapat ditonton melalui tautan berikut:
+
+[Klik di sini untuk menonton Video Demo KeMah](https://drive.google.com/file/d/1AlSi6weD5-NL5Rg9ENz8MtnjAWWPJTK-/view?usp=drive_link)
+
